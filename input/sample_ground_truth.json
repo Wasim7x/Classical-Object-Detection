@@ -1,0 +1,106 @@
+{
+  "image": "sample_image.jpg",
+  "source": "Synthetic scene rendered by tools/generate_sample_image.py (seed 7). Boxes are the exact visible extent of each fruit body; stems and leaves are excluded.",
+  "objects": [
+    {
+      "label": "apple",
+      "variant": "red",
+      "bbox": [
+        75,
+        154,
+        180,
+        157
+      ]
+    },
+    {
+      "label": "orange",
+      "variant": "orange",
+      "bbox": [
+        280,
+        151,
+        181,
+        187
+      ]
+    },
+    {
+      "label": "apple",
+      "variant": "green",
+      "bbox": [
+        497,
+        150,
+        166,
+        145
+      ]
+    },
+    {
+      "label": "orange",
+      "variant": "orange",
+      "bbox": [
+        699,
+        152,
+        180,
+        177
+      ]
+    },
+    {
+      "label": "apple",
+      "variant": "dark_red",
+      "bbox": [
+        873,
+        169,
+        174,
+        153
+      ]
+    },
+    {
+      "label": "orange",
+      "variant": "deep_orange",
+      "bbox": [
+        104,
+        455,
+        172,
+        179
+      ]
+    },
+    {
+      "label": "apple",
+      "variant": "blush",
+      "bbox": [
+        272,
+        460,
+        176,
+        155
+      ]
+    },
+    {
+      "label": "orange",
+      "variant": "orange",
+      "bbox": [
+        517,
+        462,
+        168,
+        176
+      ]
+    },
+    {
+      "label": "orange",
+      "variant": "deep_orange",
+      "bbox": [
+        684,
+        449,
+        164,
+        172
+      ]
+    },
+    {
+      "label": "apple",
+      "variant": "red",
+      "bbox": [
+        908,
+        467,
+        184,
+        160
+      ]
+    }
+  ]
+}

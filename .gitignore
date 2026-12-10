@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project outputs: keep the folder and the committed sample results only
+output/*
+!output/.gitkeep
+!output/sample_image_annotated.jpg
+!output/sample_image_mask.png
+!output/sample_image_detections.json

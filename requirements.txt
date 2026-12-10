@@ -1,0 +1,17 @@
+# Image processing: colour conversion, thresholding, morphology, distance transform, contours.
+# The headless build has no GUI dependencies, which suits servers and edge devices.
+opencv-python-headless>=4.8,<6
+
+# Array operations used by OpenCV and by the feature calculations.
+numpy>=1.24,<3
+
+# Web interface and detection API. Uvicorn is the ASGI server that runs it,
+# python-multipart parses image uploads and Jinja2 renders the HTML page.
+fastapi>=0.167,<1
+uvicorn>=0.30
+python-multipart>=0.0.18
+Jinja2>=3.1,<4
+
+# Unit tests. httpx2 is required by FastAPI's TestClient.
+pytest>=8.0
+httpx2>=2.0

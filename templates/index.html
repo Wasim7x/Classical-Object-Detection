@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apple &amp; Orange Detector</title>
+  <link rel="stylesheet" href="{{ url_path_for('static', path='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Apple &amp; Orange Detector</h1>
+      <p class="lead">
+        Locates and labels apples and oranges in a photo using classical computer vision:
+        HSV colour segmentation, morphology, contour analysis and rule-based classification
+        with OpenCV. No deep learning or pre-trained models are used.
+      </p>
+    </div>
+  </header>
+
+  <main class="container" id="app"
+        data-detect-url="{{ url_path_for('detect') }}"
+        data-max-bytes="{{ max_upload_bytes }}"
+        data-allowed-extensions="{{ allowed_extensions }}">
+
+    <section class="card" aria-labelledby="upload-title">
+      <h2 id="upload-title">Upload an image</h2>
+      <label class="dropzone" id="dropzone" for="file-input">
+        <input type="file" id="file-input" class="visually-hidden" accept=".jpg,.jpeg,.png,image/jpeg,image/png">
+        <span class="dropzone-text"><strong>Choose an image</strong> or drag it here</span>
+        <span class="dropzone-hint">JPG, JPEG or PNG, up to {{ max_upload_mb }} MB</span>
+      </label>
+
+      <div class="preview" id="preview" hidden>
+        <img id="preview-image" alt="Preview of the selected image">
+        <p class="file-name" id="file-name"></p>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="detect-button" disabled>Detect Objects</button>
+        <button type="button" class="btn btn-secondary" id="reset-button">Clear</button>
+      </div>
+
+      <div class="alert" id="error-message" role="alert" hidden></div>
+      <div class="loading" id="loading" role="status" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Processing image…</span>
+      </div>
+    </section>
+
+    <section id="results" hidden>
+      <div class="card">
+        <h2>Detection summary</h2>
+        <div class="summary">
+          <div class="stat stat-total">
+            <span class="stat-value" id="count-total">0</span>
+            <span class="stat-label">Total objects</span>
+          </div>
+          <div class="stat stat-apple">
+            <span class="stat-value" id="count-apple">0</span>
+            <span class="stat-label">Apples</span>
+          </div>
+          <div class="stat stat-orange">
+            <span class="stat-value" id="count-orange">0</span>
+            <span class="stat-label">Oranges</span>
+          </div>
+          <div class="stat stat-unknown">
+            <span class="stat-value" id="count-unknown">0</span>
+            <span class="stat-label">Unknown</span>
+          </div>
+        </div>
+        <p class="meta" id="result-meta"></p>
+      </div>
+
+      <div class="card">
+        <h2>Images</h2>
+        <div class="image-grid">
+          <figure>
+            <figcaption>Original image</figcaption>
+            <img id="original-image" alt="Original uploaded image">
+          </figure>
+          <figure>
+            <figcaption>Detected objects</figcaption>
+            <img id="annotated-image" alt="Image with bounding boxes around detected objects">
+          </figure>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="download-link" href="#" download>Download annotated image</a>
+        </div>
+        <details class="mask-panel">
+          <summary>Show segmentation mask</summary>
+          <p class="hint">
+            <span class="swatch swatch-apple"></span>apple colours
+            <span class="swatch swatch-orange"></span>orange colours
+            <span class="swatch swatch-fill"></span>filled holes
+            <span class="swatch swatch-outline"></span>detected regions
+          </p>
+          <img id="mask-image" alt="Colour-coded segmentation mask">
+        </details>
+      </div>
+
+      <div class="card">
+        <h2>Detection details</h2>
+        <p class="hint">
+          Coordinates are in original-image pixels. Scores are rule-based (colour share and
+          roundness), not calibrated probabilities.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Class</th>
+                <th>Score</th>
+                <th>X</th>
+                <th>Y</th>
+                <th>Width</th>
+                <th>Height</th>
+                <th>Dominant colour</th>
+                <th>Circularity</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="details-body"></tbody>
+          </table>
+        </div>
+        <p class="empty" id="no-detections" hidden>
+          No apples or oranges were found. Try a clearer photo on a plain background, or adjust
+          the HSV thresholds in config/settings.py.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    Runs on the CPU with OpenCV. Uploaded images are processed in memory and not stored.
+  </footer>
+
+  <script src="{{ url_path_for('static', path='js/script.js') }}" defer></script>
+</body>
+</html>

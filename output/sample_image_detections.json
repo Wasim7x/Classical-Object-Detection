@@ -1,0 +1,549 @@
+{
+  "summary": {
+    "total": 10,
+    "apple": 5,
+    "orange": 5,
+    "unknown": 0
+  },
+  "detections": [
+    {
+      "id": 1,
+      "label": "Apple",
+      "confidence": 0.988,
+      "bbox": {
+        "x": 75,
+        "y": 134,
+        "width": 180,
+        "height": 177
+      },
+      "scores": {
+        "Apple": 0.988,
+        "Orange": 0.012
+      },
+      "reason": "mostly red (97%), circularity 0.81",
+      "features": {
+        "shape": {
+          "area": 10274.5,
+          "perimeter": 399.747,
+          "aspect_ratio": 1.017,
+          "circularity": 0.808,
+          "solidity": 0.969,
+          "extent": 0.726,
+          "processed_bbox": [
+            50,
+            89,
+            120,
+            118
+          ]
+        },
+        "color": {
+          "mean_hue": 178.827,
+          "mean_saturation": 217.462,
+          "mean_value": 128.219,
+          "family_fractions": {
+            "red": 0.969,
+            "yellow": 0.001,
+            "green": 0.025,
+            "orange": 0.0
+          },
+          "class_fractions": {
+            "Apple": 0.995,
+            "Orange": 0.0
+          },
+          "dominant_color": "red"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "label": "Orange",
+      "confidence": 0.967,
+      "bbox": {
+        "x": 280,
+        "y": 152,
+        "width": 180,
+        "height": 186
+      },
+      "scores": {
+        "Apple": 0.033,
+        "Orange": 0.967
+      },
+      "reason": "mostly orange (99%), circularity 0.88",
+      "features": {
+        "shape": {
+          "area": 11335.5,
+          "perimeter": 402.718,
+          "aspect_ratio": 0.968,
+          "circularity": 0.878,
+          "solidity": 0.989,
+          "extent": 0.762,
+          "processed_bbox": [
+            187,
+            101,
+            120,
+            124
+          ]
+        },
+        "color": {
+          "mean_hue": 15.17,
+          "mean_saturation": 229.42,
+          "mean_value": 185.178,
+          "family_fractions": {
+            "red": 0.0,
+            "yellow": 0.001,
+            "green": 0.0,
+            "orange": 0.994
+          },
+          "class_fractions": {
+            "Apple": 0.001,
+            "Orange": 0.994
+          },
+          "dominant_color": "orange"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "label": "Apple",
+      "confidence": 0.867,
+      "bbox": {
+        "x": 496,
+        "y": 149,
+        "width": 167,
+        "height": 147
+      },
+      "scores": {
+        "Apple": 0.867,
+        "Orange": 0.133
+      },
+      "reason": "mostly green (100%), circularity 0.89",
+      "features": {
+        "shape": {
+          "area": 8734.5,
+          "perimeter": 351.463,
+          "aspect_ratio": 1.133,
+          "circularity": 0.889,
+          "solidity": 0.989,
+          "extent": 0.803,
+          "processed_bbox": [
+            331,
+            99,
+            111,
+            98
+          ]
+        },
+        "color": {
+          "mean_hue": 43.238,
+          "mean_saturation": 176.129,
+          "mean_value": 143.052,
+          "family_fractions": {
+            "red": 0.0,
+            "yellow": 0.001,
+            "green": 0.996,
+            "orange": 0.0
+          },
+          "class_fractions": {
+            "Apple": 0.996,
+            "Orange": 0.0
+          },
+          "dominant_color": "green"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "label": "Orange",
+      "confidence": 0.954,
+      "bbox": {
+        "x": 699,
+        "y": 153,
+        "width": 179,
+        "height": 174
+      },
+      "scores": {
+        "Apple": 0.046,
+        "Orange": 0.954
+      },
+      "reason": "mostly orange (99%), circularity 0.87",
+      "features": {
+        "shape": {
+          "area": 10712.5,
+          "perimeter": 392.919,
+          "aspect_ratio": 1.026,
+          "circularity": 0.872,
+          "solidity": 0.987,
+          "extent": 0.776,
+          "processed_bbox": [
+            466,
+            102,
+            119,
+            116
+          ]
+        },
+        "color": {
+          "mean_hue": 15.066,
+          "mean_saturation": 229.732,
+          "mean_value": 185.779,
+          "family_fractions": {
+            "red": 0.004,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.989
+          },
+          "class_fractions": {
+            "Apple": 0.004,
+            "Orange": 0.989
+          },
+          "dominant_color": "orange"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "label": "Apple",
+      "confidence": 0.864,
+      "bbox": {
+        "x": 874,
+        "y": 170,
+        "width": 173,
+        "height": 151
+      },
+      "scores": {
+        "Apple": 0.864,
+        "Orange": 0.136
+      },
+      "reason": "mostly red (100%), circularity 0.89",
+      "features": {
+        "shape": {
+          "area": 9403.5,
+          "perimeter": 364.291,
+          "aspect_ratio": 1.139,
+          "circularity": 0.89,
+          "solidity": 0.989,
+          "extent": 0.81,
+          "processed_bbox": [
+            583,
+            113,
+            115,
+            101
+          ]
+        },
+        "color": {
+          "mean_hue": 175.05,
+          "mean_saturation": 219.037,
+          "mean_value": 97.273,
+          "family_fractions": {
+            "red": 0.997,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.0
+          },
+          "class_fractions": {
+            "Apple": 0.997,
+            "Orange": 0.0
+          },
+          "dominant_color": "red"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "label": "Orange",
+      "confidence": 0.971,
+      "bbox": {
+        "x": 105,
+        "y": 456,
+        "width": 169,
+        "height": 177
+      },
+      "scores": {
+        "Apple": 0.029,
+        "Orange": 0.971
+      },
+      "reason": "mostly orange (99%), circularity 0.88",
+      "features": {
+        "shape": {
+          "area": 10170.0,
+          "perimeter": 380.676,
+          "aspect_ratio": 0.958,
+          "circularity": 0.882,
+          "solidity": 0.987,
+          "extent": 0.763,
+          "processed_bbox": [
+            70,
+            304,
+            113,
+            118
+          ]
+        },
+        "color": {
+          "mean_hue": 13.177,
+          "mean_saturation": 235.281,
+          "mean_value": 181.427,
+          "family_fractions": {
+            "red": 0.002,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.988
+          },
+          "class_fractions": {
+            "Apple": 0.002,
+            "Orange": 0.988
+          },
+          "dominant_color": "orange"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "label": "Apple",
+      "confidence": 0.936,
+      "bbox": {
+        "x": 272,
+        "y": 459,
+        "width": 157,
+        "height": 155
+      },
+      "scores": {
+        "Apple": 0.936,
+        "Orange": 0.064
+      },
+      "reason": "mostly red (92%), circularity 0.79",
+      "features": {
+        "shape": {
+          "area": 7832.5,
+          "perimeter": 353.463,
+          "aspect_ratio": 1.019,
+          "circularity": 0.788,
+          "solidity": 0.954,
+          "extent": 0.724,
+          "processed_bbox": [
+            181,
+            306,
+            105,
+            103
+          ]
+        },
+        "color": {
+          "mean_hue": 4.081,
+          "mean_saturation": 203.14,
+          "mean_value": 160.033,
+          "family_fractions": {
+            "red": 0.918,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.075
+          },
+          "class_fractions": {
+            "Apple": 0.918,
+            "Orange": 0.075
+          },
+          "dominant_color": "red"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "label": "Orange",
+      "confidence": 0.964,
+      "bbox": {
+        "x": 518,
+        "y": 462,
+        "width": 168,
+        "height": 174
+      },
+      "scores": {
+        "Apple": 0.036,
+        "Orange": 0.964
+      },
+      "reason": "mostly orange (99%), circularity 0.88",
+      "features": {
+        "shape": {
+          "area": 9916.0,
+          "perimeter": 377.161,
+          "aspect_ratio": 0.966,
+          "circularity": 0.876,
+          "solidity": 0.989,
+          "extent": 0.763,
+          "processed_bbox": [
+            345,
+            308,
+            112,
+            116
+          ]
+        },
+        "color": {
+          "mean_hue": 15.212,
+          "mean_saturation": 228.405,
+          "mean_value": 185.36,
+          "family_fractions": {
+            "red": 0.0,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.994
+          },
+          "class_fractions": {
+            "Apple": 0.0,
+            "Orange": 0.994
+          },
+          "dominant_color": "orange"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "label": "Orange",
+      "confidence": 0.918,
+      "bbox": {
+        "x": 681,
+        "y": 450,
+        "width": 162,
+        "height": 170
+      },
+      "scores": {
+        "Apple": 0.082,
+        "Orange": 0.918
+      },
+      "reason": "mostly orange (99%), circularity 0.85",
+      "features": {
+        "shape": {
+          "area": 9155.5,
+          "perimeter": 368.919,
+          "aspect_ratio": 0.956,
+          "circularity": 0.845,
+          "solidity": 0.976,
+          "extent": 0.75,
+          "processed_bbox": [
+            454,
+            300,
+            108,
+            113
+          ]
+        },
+        "color": {
+          "mean_hue": 13.22,
+          "mean_saturation": 234.617,
+          "mean_value": 182.279,
+          "family_fractions": {
+            "red": 0.0,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.986
+          },
+          "class_fractions": {
+            "Apple": 0.0,
+            "Orange": 0.986
+          },
+          "dominant_color": "orange"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "label": "Apple",
+      "confidence": 0.873,
+      "bbox": {
+        "x": 909,
+        "y": 467,
+        "width": 183,
+        "height": 160
+      },
+      "scores": {
+        "Apple": 0.873,
+        "Orange": 0.127
+      },
+      "reason": "mostly red (100%), circularity 0.88",
+      "features": {
+        "shape": {
+          "area": 10451.5,
+          "perimeter": 385.262,
+          "aspect_ratio": 1.14,
+          "circularity": 0.885,
+          "solidity": 0.989,
+          "extent": 0.801,
+          "processed_bbox": [
+            606,
+            311,
+            122,
+            107
+          ]
+        },
+        "color": {
+          "mean_hue": 178.268,
+          "mean_saturation": 219.399,
+          "mean_value": 128.13,
+          "family_fractions": {
+            "red": 0.999,
+            "yellow": 0.0,
+            "green": 0.0,
+            "orange": 0.0
+          },
+          "class_fractions": {
+            "Apple": 0.999,
+            "Orange": 0.0
+          },
+          "dominant_color": "red"
+        }
+      }
+    }
+  ],
+  "image_size": {
+    "width": 1200,
+    "height": 800
+  },
+  "processed_size": {
+    "width": 800,
+    "height": 533
+  },
+  "processing_time_ms": 25.666,
+  "evaluation": {
+    "iou_threshold": 0.5,
+    "localization": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "mean_iou": 0.958
+    },
+    "overall": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "per_class": {
+      "Apple": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Orange": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "predicted_counts": {
+      "total": 10,
+      "apple": 5,
+      "orange": 5,
+      "unknown": 0
+    },
+    "ground_truth_counts": {
+      "total": 10,
+      "apple": 5,
+      "orange": 5,
+      "unknown": 0
+    }
+  }
+}
